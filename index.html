@@ -4,8 +4,36 @@
   <meta charset="utf-8">
   <!-- the security policy and the other protective headers come from the host: see _headers -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Piyush Kasle</title>
-  <meta name="description" content="Piyush Kasle, software engineer for backend and full stack work with a lean toward ML infrastructure: model serving, deployment and monitoring. MS Software Engineering, Florida Tech. Available to start immediately.">
+  <title>Piyush Kasle · Software Engineer</title>
+  <meta name="description" content="Piyush Kasle, software engineer for backend, full stack and ML infrastructure: APIs, databases, model serving and monitoring. MS Software Engineering, Florida Tech. Available to start immediately.">
+  <link rel="canonical" href="https://piyushkasle.dev/">
+  <!-- the card LinkedIn, Slack, iMessage and others show when the address is shared (image: scripts/og-image.mjs) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Piyush Kasle">
+  <meta property="og:url" content="https://piyushkasle.dev/">
+  <meta property="og:title" content="Piyush Kasle · Software Engineer">
+  <meta property="og:description" content="Backend, full stack and ML infrastructure. MS Software Engineering, Florida Tech. Available to start immediately.">
+  <meta property="og:image" content="https://piyushkasle.dev/assets/og/card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Piyush Kasle, Software Engineer, over a night sky with the sun">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- who this page is about, for search engines (a data block: never run, so the script policy doesn't apply) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Piyush Kasle",
+    "url": "https://piyushkasle.dev/",
+    "jobTitle": "Software Engineer",
+    "sameAs": ["https://github.com/HumbleFool02", "https://www.linkedin.com/in/piyush-kasle-504067292/"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Florida Institute of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "University of Mumbai" }
+    ],
+    "knowsAbout": ["Backend development", "Full stack development", "ML infrastructure"]
+  }
+  </script>
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0c1530">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
@@ -68,8 +96,8 @@
       <span class="sr-only">Hi! I am Piyush.</span><span class="gate__typed" aria-hidden="true" data-type-plain="Hi! I am " data-type-accent="Piyush."></span><span class="gate__caret" aria-hidden="true"></span>
     </h2>
     <p class="gate__lines">
-      <span class="sr-only">Software Development Engineer. I build backends, keep ML models running, and write down the tradeoff.</span>
-      <span class="gate__line" aria-hidden="true" data-lines="Software Development Engineer.|I build backends.|I keep ML models running.|I write down the tradeoff."></span><span class="gate__caret gate__caret--line" aria-hidden="true"></span>
+      <span class="sr-only">Software Engineer. I build backends and APIs, keep ML models running, and write down the tradeoff.</span>
+      <span class="gate__line" aria-hidden="true" data-lines="Software Engineer.|I build backends and APIs.|I keep ML models running.|I write down the tradeoff."></span><span class="gate__caret gate__caret--line" aria-hidden="true"></span>
     </p>
     <div class="gate__actions">
       <button class="btn-comet gate__enter" type="button" data-enter="sound" data-comet>
@@ -126,7 +154,7 @@
       <span class="hero__lst" data-lst title="Your local sidereal time, worked out from your time zone: the right ascension crossing the meridian overhead where you are, right now"></span>
     </div>
     <h1 class="hero__name">Piyush<br>Kasle</h1>
-    <p class="hero__role">Software Development Engineer</p>
+    <p class="hero__role">Software Engineer</p>
     <!-- sun by day, moon by night: drawn on the canvas by assets/js/sunmoon.js -->
     <div class="pk-orb-wrap" aria-hidden="true">
       <div class="pk-orb-inner">
@@ -140,8 +168,8 @@
     <div class="section__grid">
       <h2 class="section__label"><span class="tw"><svg width="9" height="9" aria-hidden="true"><use href="#star"/></svg></span>01 / About</h2>
       <div class="about">
-        <p class="headline">The work around the model that <span class="shimmer">keeps it running.</span></p>
-        <p class="about__body">I'm a software engineer with a Master's in Software Engineering from Florida Tech and a year of backend experience at Acaira Technologies. I build APIs, databases and the infrastructure that keeps ML models running, and I care about tests, observability and clear tradeoffs.</p>
+        <p class="headline">Software built around <span class="shimmer">the people who use it.</span></p>
+        <p class="about__body">I'm a software engineer who builds backends, full stack apps and the infrastructure that keeps ML models running. At Acaira Technologies I built the backend of a school app used daily by about 1,100 students, and for my Master's in Software Engineering at Florida Tech I built an MLOps pipeline for the university health center. I start with the people who will use the software, and I care about tests, observability and clear tradeoffs.</p>
         <p class="about__note">Available to start immediately.</p>
       </div>
     </div>
@@ -493,9 +521,7 @@
             <header class="project__head">
               <span class="project__num">P4</span>
               <h3 class="project__title" id="p-robocon-title">robocon</h3>
-              <ul class="project__links">
-                <li><span class="todo">video ↗</span></li>
-              </ul>
+              <!-- hidden until there's a video: <ul class="project__links"><li><a class="link" href="…" target="_blank" rel="noopener">video ↗</a></li></ul> -->
               <p class="project__meta"><span class="badge">Competition</span><span>Dec 2021 to May 2023</span><span>Team Robocon CRCE</span></p>
             </header>
             <p class="project__lede">Two seasons on Team Robocon CRCE, my college's team in DD Robocon, India's national round of ABU Robocon. I went from writing the drive code to leading the computer science side and driving the robot in matches.</p>
@@ -531,13 +557,11 @@
                 </ul>
               </div>
             </div>
-            <!-- photos go in assets/img/; replace a placeholder with
-                 <figure class="media"><img src="assets/img/robocon-1.jpg" alt="…" loading="lazy"><figcaption>…</figcaption></figure> -->
-            <div class="gallery">
-              <figure class="media media--placeholder"><span class="todo">photo of you at the competition</span></figure>
-              <figure class="media media--placeholder"><span class="todo">photo (optional)</span></figure>
-              <figure class="media media--placeholder"><span class="todo">photo (optional)</span></figure>
-            </div>
+            <!-- hidden until there are photos. They go in assets/img/, one to three figures in a gallery:
+                 <div class="gallery">
+                   <figure class="media"><img src="assets/img/robocon-1.jpg" alt="…" loading="lazy"><figcaption>…</figcaption></figure>
+                 </div> -->
+
           </article>
             </div>
           </dialog>
@@ -566,6 +590,18 @@
                   <div class="timeline__org">University of Mumbai · Fr. Conceicao Rodrigues College of Engineering</div>
                 </div>
                 <p class="timeline__note">Where I spent two seasons on Team Robocon CRCE and built the smart parking system as my final year project.</p>
+                <div class="timeline__courses">
+                  <p class="timeline__label">Relevant coursework</p>
+                  <ul class="tags">
+                    <li class="tag">Data Structures and Algorithms</li>
+                    <li class="tag">System Design</li>
+                    <li class="tag">Distributed Systems</li>
+                    <li class="tag">Computer Networks</li>
+                    <li class="tag">Web Programming</li>
+                    <li class="tag">Machine Learning</li>
+                    <li class="tag">Artificial Intelligence</li>
+                  </ul>
+                </div>
               </div>
             </li>
             <li class="timeline__item">
@@ -597,9 +633,22 @@
                     <span class="timeline__place">Melbourne, Florida</span>
                   </div>
                   <h3 class="timeline__role">MS, Software Engineering</h3>
-                  <div class="timeline__org">Florida Institute of Technology</div>
+                  <div class="timeline__org">Florida Institute of Technology · GPA&nbsp;3.6/4.0</div>
                 </div>
-                <p class="timeline__note">Graduated May 2026. Capstone: the MLOps pipeline above, built for the university health center. Coursework included Advanced Software Engineering, Advanced Software Testing, Software Architecture and Design, and Advanced Database Systems.</p>
+                <p class="timeline__note">Graduated May 2026. Capstone: the MLOps pipeline above, built for the university health center.</p>
+                <div class="timeline__courses">
+                  <p class="timeline__label">Relevant coursework</p>
+                  <ul class="tags">
+                    <li class="tag">Software Architecture and Design</li>
+                    <li class="tag">Advanced Software Engineering</li>
+                    <li class="tag">Advanced Algorithms</li>
+                    <li class="tag">Advanced Database Systems</li>
+                    <li class="tag">Advanced Software Testing</li>
+                    <li class="tag">Artificial Intelligence</li>
+                    <li class="tag">Software Metrics</li>
+                    <li class="tag">Cyber Threats</li>
+                  </ul>
+                </div>
               </div>
             </li>
             <li class="timeline__item">
@@ -626,7 +675,7 @@
     <div class="section__grid">
       <h2 class="section__label"><span class="tw"><svg width="9" height="9" aria-hidden="true"><use href="#star"/></svg></span>05 / Contact</h2>
       <div class="contact">
-        <p class="contact__lede">Open to new grad software engineering roles in backend, full stack and ML infrastructure. Available to start immediately.</p>
+        <p class="contact__lede">Open to software engineering roles in backend, full stack and ML infrastructure. Available to start immediately.</p>
         <!-- keep in step with the dock at the top of <body> -->
         <ul class="contact__links">
           <li><a class="pill-link" href="mailto:kaslepiyush07@gmail.com" data-email><svg aria-hidden="true"><use href="#icon-email"/></svg>Email</a></li>

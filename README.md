@@ -51,10 +51,12 @@ assets/icons/           favicon (SVG, 32px PNG, apple-touch-icon) and the text-b
 assets/icons/brands/    the stack's logos, from Simple Icons (CC0), saved here rather than loaded from a CDN
 assets/fonts/           Space Grotesk and JetBrains Mono (woff2, SIL Open Font License, licences beside them)
 assets/audio/           the black hole's sound, a 20 s seamless loop (AAC, 111 KB)
+assets/og/card.jpg      the link preview card (1200x630) shown when the address is shared; made by scripts/og-image.mjs
 data/sky.json           constellation data, generated (don't edit by hand)
 scripts/constellations.py
 scripts/timezones.py    writes assets/js/tz-places.js from tzdb's zone.tab
 scripts/build.sh        copies just the site into dist/ for publishing
+scripts/og-image.mjs    renders assets/og/card.jpg from the hero of a running copy (rerun when the hero changes)
 scripts/serve.py        local dev server
 404.html, _headers      the not-found page and the security headers (published with the site; see Security)
 wrangler.jsonc          Cloudflare Workers settings: which folder to upload, the 404 page, which addresses
@@ -218,8 +220,9 @@ change and push.
 
 ## Still placeholder
 
-Anything wrapped in `<span class="todo">` shows with a dashed underline: a Robocon video link and the
-Robocon photos.
+The Robocon video link and photos are left out until they exist: the spots are marked with HTML comments in
+`#p-robocon` (photos go in `assets/img/`). `<span class="todo">` still styles anything unfinished with a dashed
+underline, if a placeholder ever needs to show.
 
 All copy follows the master profile: availability is "Available to start immediately", and prose avoids
 hyphens and dashes (project and library names keep theirs).

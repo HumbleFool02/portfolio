@@ -596,6 +596,11 @@ html:has(.pdialog[open]) { overflow: hidden; }
 .timeline__points { display: flex; flex-direction: column; gap: 8px; max-width: 640px; margin: 12px 0 0; padding: 0; list-style: none; }
 .timeline__points li { position: relative; padding-left: 18px; font-size: 14.5px; line-height: 1.6; color: rgba(var(--pk-ink-rgb), .66); }
 .timeline__points li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 999px; background: rgba(var(--pk-accent-rgb), .75); }
+/* a degree's relevant coursework: a small label over the course names */
+.timeline__courses { max-width: 640px; margin-top: 14px; }
+.timeline__label { margin-bottom: 9px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: rgba(var(--pk-ink-rgb), .58); }
+.timeline__courses .tags { gap: 6px; }
+.timeline__courses .tag { padding: 5px 11px; font-size: 11px; }
 
 /* ── contact + footer ─────────────────────────────────────────────────── */
 
@@ -811,8 +816,8 @@ html:not(.js) .sky-hint { display: none; }
   /* experience: dates, role and place on the left, what happened on the right */
   .timeline__body { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px; }
   .timeline__head { grid-row: 1 / span 2; }
-  .timeline__note, .timeline__points { grid-column: 2; max-width: 40em; }
-  .timeline__points { align-self: start; }
+  .timeline__note, .timeline__points, .timeline__courses { grid-column: 2; max-width: 40em; }
+  .timeline__points, .timeline__courses { align-self: start; }
   .contact__lede { max-width: 17em; }
 }
 

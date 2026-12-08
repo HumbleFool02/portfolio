@@ -18,13 +18,13 @@
 const WHOLE = [
   '.site-header .brand', '.site-nav a', '.dock > a', '.sky-hint',
   '.gate__lines', '.gate__enter', '.gate__quiet',  // the cycling line retypes itself every few letters, so it stays whole
-  '.avail', '.chip', '.pcards > li', '.contact__links > li', '.site-footer > button',
+  '.avail', '.chip', '.timeline__courses .tag', '.pcards > li', '.contact__links > li', '.site-footer > button',
 ].join(',');
 // word by word
 const WORDY = [
   '.gate__hello', '.hero__coords', '.hero__name', '.hero__role',
   '.section__label', '.headline', '.about__body', '.about__note', '.stack__label',
-  '.timeline__head', '.timeline__note', '.timeline__points > li',
+  '.timeline__head', '.timeline__note', '.timeline__points > li', '.timeline__label',
   '.contact__lede', '.site-footer > span',
 ].join(',');
 // inside the text but one piece each: icons, the caret, and the sidereal clock, which rewrites itself every second
